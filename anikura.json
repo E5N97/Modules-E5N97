@@ -2,9 +2,9 @@
     "sourceName": "Anikura",
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain_url=anikura.club",
     "author": {
-        "name": "Ehsan",
+        "name": "E5N97",
         "icon": "https://github.com/github.png",
-        "url": "https://github.com/EhsanWaheed"
+        "url": "https://github.com/E5N97"
     },
     "version": "1.0.1",
     "language": "English (SUB/DUB)",
@@ -12,7 +12,7 @@
     "quality": "1080p",
     "baseUrl": "https://anikura.club/",
     "searchBaseUrl": "https://anikura.club/library?q=%s",
-    "scriptUrl": "https://raw.githubusercontent.com/EhsanWaheed/Modules-E5N97/main/anikura.js",
+    "scriptUrl": "https://raw.githubusercontent.com/E5N97/Modules-E5N97/main/anikura.js",
     "type": "anime",
     "downloadSupport": false,
     "asyncJS": true,
