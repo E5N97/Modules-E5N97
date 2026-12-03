@@ -2,9 +2,9 @@
     "sourceName": "XPass",
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain_url=xpass.top",
     "author": {
-        "name": "Ehsan",
+        "name": "E5N97",
         "icon": "https://github.com/github.png",
-        "url": "https://github.com/EhsanWaheed"
+        "url": "https://github.com/E5N97"
     },
     "version": "1.0.0",
     "language": "English (SUB)",
@@ -12,7 +12,7 @@
     "quality": "1080p",
     "baseUrl": "https://play.xpass.top/",
     "searchBaseUrl": "https://bingebang.st/search?q=%s",
-    "scriptUrl": "https://raw.githubusercontent.com/EhsanWaheed/Modules-E5N97/add-xpass-module/xpass.js",
+    "scriptUrl": "https://raw.githubusercontent.com/E5N97/Modules-E5N97/add-xpass-module/xpass.js",
     "type": "movies",
     "downloadSupport": false,
     "asyncJS": true,
