@@ -2,9 +2,9 @@
     "sourceName": "BingeBang",
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain_url=bingebang.st",
     "author": {
-        "name": "Ehsan",
+        "name": "E5N97",
         "icon": "https://github.com/github.png",
-        "url": "https://github.com/EhsanWaheed"
+        "url": "https://github.com/E5N97"
     },
     "version": "1.0.0",
     "language": "English (SUB/DUB)",
@@ -12,7 +12,7 @@
     "quality": "1080p",
     "baseUrl": "https://bingebang.st/",
     "searchBaseUrl": "https://bingebang.st/search?q=%s",
-    "scriptUrl": "https://raw.githubusercontent.com/EhsanWaheed/Modules-E5N97/main/bingebang.js",
+    "scriptUrl": "https://raw.githubusercontent.com/E5N97/Modules-E5N97/main/bingebang.js",
     "type": "anime",
     "downloadSupport": false,
     "asyncJS": true,
